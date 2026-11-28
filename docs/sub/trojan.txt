@@ -3,5 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-11-28 08:03 UTC | Nodes: 1
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&type=ws&sni=parsa-panel-u48we.wotic15356.workers.dev&fp=ios&path=%2Fpulse&host=parsa-panel-u48we.wotic15356.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20588ms%20%C2%B7%20Zippy%20%2301
+# Zippy VPN | Updated: 2026-11-28 17:40 UTC | Nodes: 2
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?security=tls&type=ws&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&path=%2F&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%201003ms%20%C2%B7%20Zippy%20%2301
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@104.21.44.113:443?security=tls&type=ws&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&path=%2F&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%201007ms%20%C2%B7%20Zippy%20%2302
