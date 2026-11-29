@@ -3,4 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-11-28 23:46 UTC | Nodes: 0
+# Zippy VPN | Updated: 2026-11-29 07:42 UTC | Nodes: 7
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?security=tls&type=ws&sni=ganniniang-hahaha.pages.dev&fp=chrome&path=%2F&host=ganniniang-hahaha.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%2099ms%20%C2%B7%20Zippy%20%2301
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?security=tls&type=ws&sni=azadnet-5vk.pages.dev&fp=chrome&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-5vk.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20120ms%20%C2%B7%20Zippy%20%2302
+trojan://123456@104.18.35.86:2096?security=tls&type=ws&sni=321dfbc6.uir-9i6.pages.dev&fp=chrome&path=%2F&host=321dfbc6.uir-9i6.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20150ms%20%C2%B7%20Zippy%20%2303
+trojan://ha97taa34p3pimbu@nexiateam.totallynotx.com:16797?security=reality&type=tcp&sni=i.s-microsoft.com&fp=chrome&pbk=rGcHrF2B0ERQ9yDK4svP2BvzBUNEYXpx6g_-VodOhCc&sid=203c1158a69b#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20TROJAN-R%20%C2%B7%20449ms%20%C2%B7%20Zippy%20%2304
+trojan://53035563-df32-463c-b23a-5e14535793b2@dimu-vz7e.ezaccess1717bbf.workers.dev:8443?security=tls&type=ws&sni=dimu-vz7e.ezaccess1717bbf.workers.dev&fp=ios&path=%2Fstream%2FDEVCOP%2F5e14535793b2%3Fed%3D2048&host=dimu-vz7e.ezaccess1717bbf.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20442ms%20%C2%B7%20Zippy%20%2305
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@172.67.199.12:443?security=tls&type=ws&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&path=%2F&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20767ms%20%C2%B7%20Zippy%20%2306
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@104.21.44.113:443?security=tls&type=ws&sni=lingering-fire-1fe9.vpnetwork3567.workers.dev&fp=chrome&path=%2F&host=lingering-fire-1fe9.vpnetwork3567.workers.dev&alpn=http%2F1.1#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20812ms%20%C2%B7%20Zippy%20%2307
