@@ -3,9 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-04 04:33 UTC | Nodes: 5
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&type=tcp&sni=a7x2a06a22.boredgamings.xyz&fp=chrome&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20183ms%20%C2%B7%20Zippy%20%2301
-trojan://pH%5B%5DS%5BBh%3A_%3AD6T4k@185.158.133.107:443?security=tls&type=ws&sni=azadnet-692.pages.dev&fp=chrome&path=%2FtrsVu9Ualb1DOfGjpw&host=azadnet-692.pages.dev#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20332ms%20%C2%B7%20Zippy%20%2302
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?security=tls&type=tcp&sni=jpk.wentibuxiaobuda.xyz&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%C2%B7%20TROJAN%20%C2%B7%20416ms%20%C2%B7%20Zippy%20%2303
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&type=tcp&sni=n1.krugvpn.me&fp=ios&alpn=h2#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20TROJAN%20%C2%B7%20748ms%20%C2%B7%20Zippy%20%2304
-trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&type=tcp&sni=n1.krugvpn.me&fp=chrome&alpn=h2#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20784ms%20%C2%B7%20Zippy%20%2305
+# Zippy VPN | Updated: 2026-12-04 15:04 UTC | Nodes: 1
+trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?security=tls&type=tcp&sni=jpk.wentibuxiaobuda.xyz&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%C2%B7%20TROJAN%20%C2%B7%20421ms%20%C2%B7%20Zippy%20%2301
