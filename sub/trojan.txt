@@ -3,11 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-06 00:15 UTC | Nodes: 7
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&type=tcp&sni=t06.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%2040ms%20%C2%B7%20Zippy%20%2301
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&type=tcp&sni=t07.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%2048ms%20%C2%B7%20Zippy%20%2302
-trojan://reinz@104.26.6.171:443?security=tls&type=ws&sni=tsg3.pages.dev&fp=chrome&path=%2F%3Fed%3D2560&host=tsg3.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%2077ms%20%C2%B7%20Zippy%20%2303
-trojan://pH%5B%5DS%5BBh%3A_%3AD6T4k@104.19.45.195:443?security=tls&type=ws&sni=azadnet-692.pages.dev&fp=chrome&path=%2FtrsVu9Ualb1DOfGjpw&host=azadnet-692.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%2097ms%20%C2%B7%20Zippy%20%2304
-trojan://pH%5B%5DS%5BBh%3A_%3AD6T4k@185.158.133.107:443?security=tls&type=ws&sni=azadnet-692.pages.dev&fp=chrome&path=%2FtrsVu9Ualb1DOfGjpw&host=azadnet-692.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%20235ms%20%C2%B7%20Zippy%20%2305
-trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&type=tcp&sni=v2.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%20632ms%20%C2%B7%20Zippy%20%2306
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20629ms%20%C2%B7%20Zippy%20%2307
+# Zippy VPN | Updated: 2026-12-06 07:48 UTC | Nodes: 7
+trojan://bpb-trojan@russia.com:443?security=tls&type=ws&sni=kargar001.pages.dev&fp=chrome&path=%2Ftr%3Fed%3D2560&host=kargar001.pages.dev&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%2096ms%20%C2%B7%20Zippy%20%2301
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&type=tcp&sni=t07.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20150ms%20%C2%B7%20Zippy%20%2302
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&type=tcp&sni=t06.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20152ms%20%C2%B7%20Zippy%20%2303
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&type=tcp&sni=v.bitfabric.cam&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%20728ms%20%C2%B7%20Zippy%20%2304
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?security=tls&type=tcp&sni=v.bitfabric.cam&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%20735ms%20%C2%B7%20Zippy%20%2305
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20720ms%20%C2%B7%20Zippy%20%2306
+trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&type=ws&sni=parsa-panel-u48we.wotic15356.workers.dev&fp=chrome&path=%2Fpulse&host=parsa-panel-u48we.wotic15356.workers.dev#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20844ms%20%C2%B7%20Zippy%20%2307
