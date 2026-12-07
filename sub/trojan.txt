@@ -3,7 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-07 08:40 UTC | Nodes: 3
-trojan://gkar06wxcx9xu4uw@free.free-host.store:443?security=tls&type=tcp&sni=free.free-host.store&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20512ms%20%C2%B7%20Zippy%20%2301
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20583ms%20%C2%B7%20Zippy%20%2302
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20668ms%20%C2%B7%20Zippy%20%2303
+# Zippy VPN | Updated: 2026-12-07 23:01 UTC | Nodes: 2
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&type=tcp&sni=v.bitfabric.cam&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%20656ms%20%C2%B7%20Zippy%20%2301
+trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?security=tls&type=tcp&sni=v.bitfabric.cam&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%20658ms%20%C2%B7%20Zippy%20%2302
