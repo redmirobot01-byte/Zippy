@@ -3,10 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-06 18:00 UTC | Nodes: 6
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&type=tcp&sni=t07.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20177ms%20%C2%B7%20Zippy%20%2301
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&type=tcp&sni=t07.emfast.top&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20248ms%20%C2%B7%20Zippy%20%2302
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20636ms%20%C2%B7%20Zippy%20%2303
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20662ms%20%C2%B7%20Zippy%20%2304
-trojan://7b3109586b86483e3cfbe7acf298df37@v.bitfabric.cam:2083?security=tls&type=tcp&sni=v.bitfabric.cam&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20TROJAN%20%C2%B7%201681ms%20%C2%B7%20Zippy%20%2305
-trojan://3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV@fr.pipewer.com:8443?security=tls&type=tcp&sni=fr.pipewer.com&fp=firefox&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%205225ms%20%C2%B7%20Zippy%20%2306
+# Zippy VPN | Updated: 2026-12-07 00:24 UTC | Nodes: 5
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?security=tls&type=ws&sni=ganniniang-hahaha.pages.dev&fp=chrome&path=%2F&host=ganniniang-hahaha.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%20137ms%20%C2%B7%20Zippy%20%2301
+trojan://Telegram-Config0plus-983ced63-fcf0-4d15-b81b-432e32e9b932@45.130.125.0:443?security=tls&type=ws&sni=api24-normal.tiktokv.com.r3xxe.eu.cc&fp=chrome&path=%2Fus-gllc&host=api24-normal.tiktokv.com.r3xxe.eu.cc#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20122ms%20%C2%B7%20Zippy%20%2302
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@104.21.79.17:443?security=tls&type=ws&sni=web-50b051-fd1a77.kingnet7dmn.biz.id&fp=chrome&path=%2Ftr%2FxgIpW572ghv1vWk0aW9&host=web-50b051-fd1a77.kingnet7dmn.biz.id&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20132ms%20%C2%B7%20Zippy%20%2303
+trojan://TsX0XJKMa2h%24CbKr0k@188.114.97.9:443?security=tls&type=ws&sni=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&fp=chrome&path=%2Ftr%2FmPwnfIHtx0vldKy0A5AGJTZB&host=idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20145ms%20%C2%B7%20Zippy%20%2304
+trojan://74480619-b6a8-4ab8-94e1-1132fc18b2fa@104.16.72.70:443?security=tls&type=ws&sni=unnes.ac.id.r3xxe.eu.cc&fp=chrome&path=%2Fau-mt&host=unnes.ac.id.r3xxe.eu.cc#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20146ms%20%C2%B7%20Zippy%20%2305
