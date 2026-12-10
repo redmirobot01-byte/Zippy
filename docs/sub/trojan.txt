@@ -3,5 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-10 03:20 UTC | Nodes: 1
-trojan://ce1b698f-7dfb-4bb0-9605-987576a72bfd@us02.node.qixi.best:443?security=tls&type=ws&sni=us02.node.qixi.best&fp=firefox&path=%2Fdownload&host=us02.node.qixi.best#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20499ms%20%C2%B7%20Zippy%20%2301
+# Zippy VPN | Updated: 2026-12-10 18:35 UTC | Nodes: 5
+trojan://wmE07TDrSE4z1-c6weJurQP827HLp6wQ@31.77.138.59:443?security=tls&type=grpc&sni=fl.global-cdn.org&fp=firefox&serviceName=ajv&mode=gun&alpn=h2#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20TROJAN%20%C2%B7%20490ms%20%C2%B7%20Zippy%20%2301
+trojan://UX82473651@45.135.228.80:443?security=tls&type=tcp&sni=faithful-lemming.otter826.click&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20680ms%20%C2%B7%20Zippy%20%2302
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20775ms%20%C2%B7%20Zippy%20%2303
+trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&type=tcp&sni=it194.pacemakere.com&fp=chrome#%F0%9F%87%B9%F0%9F%87%BC%20TW%20%C2%B7%20TROJAN%20%C2%B7%20566ms%20%C2%B7%20Zippy%20%2304
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20985ms%20%C2%B7%20Zippy%20%2305
