@@ -3,5 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-11 10:58 UTC | Nodes: 1
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20651ms%20%C2%B7%20Zippy%20%2301
+# Zippy VPN | Updated: 2026-12-12 05:59 UTC | Nodes: 6
+trojan://AQnjHrSSU8Lrc1pXsydoVRKAo-fp_04j@nltrj2.cryposikel.ru:443?security=tls&type=ws&sni=nltrj2.cryposikel.ru&fp=chrome&path=%2Ftrojan&host=nltrj2.cryposikel.ru#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20TROJAN%20%C2%B7%20441ms%20%C2%B7%20Zippy%20%2301
+trojan://1faf4714-e935-4277-911e-89cae6786f63@31.57.47.120:24421?security=tls&type=tcp&sni=v1us9.stablenode.cloud&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20206ms%20%C2%B7%20Zippy%20%2302
+trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?security=tls&type=ws&sni=ganniniang-hahaha.pages.dev&fp=chrome&path=%2F&host=ganniniang-hahaha.pages.dev#%F0%9F%8C%90%20GL%20%C2%B7%20TROJAN%20%C2%B7%20196ms%20%C2%B7%20Zippy%20%2303
+trojan://pH%5B%5DS%5BBh%3A_%3AD6T4k@104.19.45.195:443?security=tls&type=ws&sni=azadnet-692.pages.dev&fp=chrome&path=%2FtrsVu9Ualb1DOfGjpw&host=azadnet-692.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20187ms%20%C2%B7%20Zippy%20%2304
+trojan://UX82473651@81.28.13.180:443?security=tls&type=tcp&sni=precise-bream.otter826.click&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20780ms%20%C2%B7%20Zippy%20%2305
+trojan://UX82473651@91.243.81.119:443?security=tls&type=tcp&sni=keen-mammal.otter826.click&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20747ms%20%C2%B7%20Zippy%20%2306
