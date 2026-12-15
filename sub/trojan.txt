@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-15 02:11 UTC | Nodes: 2
-trojan://UX82473651@87.121.33.206:443?security=tls&type=tcp&sni=inviting-serval.otter826.click&fp=chrome#%F0%9F%87%A6%F0%9F%87%BA%20AU%20%C2%B7%20TROJAN%20%C2%B7%20496ms%20%C2%B7%20Zippy%20%2301
-trojan://UX82473651@45.135.228.80:443?security=tls&type=tcp&sni=faithful-lemming.otter826.click&fp=chrome#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20TROJAN%20%C2%B7%20583ms%20%C2%B7%20Zippy%20%2302
+# Zippy VPN | Updated: 2026-12-15 23:28 UTC | Nodes: 3
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?security=tls&type=tcp&sni=hk.catxstar.com&fp=chrome#%F0%9F%87%AC%F0%9F%87%A7%20GB%20%C2%B7%20TROJAN%20%C2%B7%20291ms%20%C2%B7%20Zippy%20%2301
+trojan://UX82473651@94.177.131.173:443?security=tls&type=tcp&sni=logical-kodiak.otter826.click&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%C2%B7%20TROJAN%20%C2%B7%20461ms%20%C2%B7%20Zippy%20%2302
+trojan://UX82473651@87.121.33.113:443?security=tls&type=tcp&sni=glad-mallard.otter826.click&fp=chrome#%F0%9F%87%A6%F0%9F%87%BA%20AU%20%C2%B7%20TROJAN%20%C2%B7%20569ms%20%C2%B7%20Zippy%20%2303
