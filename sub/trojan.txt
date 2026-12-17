@@ -3,5 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-17 01:50 UTC | Nodes: 1
-trojan://4Nbq9qthcWnecVf-cxLsEbjt7vQ7Qy@185.86.145.143:443?security=tls&type=tcp&sni=node229.overgroup.cloud&fp=firefox&alpn=h2%2Chttp%2F1.1#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20569ms%20%C2%B7%20Zippy%20%2301
+# Zippy VPN | Updated: 2026-12-17 10:05 UTC | Nodes: 0
