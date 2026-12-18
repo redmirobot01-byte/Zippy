@@ -3,9 +3,5 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-18 05:38 UTC | Nodes: 5
-trojan://bpb-trojan@104.26.4.57:443?security=tls&type=ws&sni=kargar001.pages.dev&fp=chrome&path=%2Ftr&host=kargar001.pages.dev&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%2085ms%20%C2%B7%20Zippy%20%2301
-trojan://bpb-trojan@172.67.71.122:443?security=tls&type=ws&sni=kargar001.pages.dev&fp=chrome&path=%2Ftr&host=kargar001.pages.dev&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20126ms%20%C2%B7%20Zippy%20%2302
-trojan://trojan@104.18.35.86:8443?security=tls&type=ws&sni=longwanghen.pages.dev&fp=chrome&path=%2F&host=longwanghen.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20148ms%20%C2%B7%20Zippy%20%2303
-trojan://auto@104.17.128.1:2096?security=tls&type=ws&sni=azadnet-5o5.pages.dev&fp=chrome&path=%2Fazadnet-5o5.pages.dev%2F%3Fed%3D2560&host=azadnet-5o5.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20218ms%20%C2%B7%20Zippy%20%2304
-trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us01.node.qixi.best:443?security=tls&type=ws&sni=us01.node.qixi.best&fp=firefox&path=%2Fdownload&host=us01.node.qixi.best#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20TROJAN%20%C2%B7%20612ms%20%C2%B7%20Zippy%20%2305
+# Zippy VPN | Updated: 2026-12-18 13:00 UTC | Nodes: 1
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?security=tls&type=ws&sni=azadnet-5vk.pages.dev&fp=chrome&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&host=azadnet-5vk.pages.dev#%F0%9F%87%A8%F0%9F%87%A6%20CA%20%C2%B7%20TROJAN%20%C2%B7%20257ms%20%C2%B7%20Zippy%20%2301
