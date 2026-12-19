@@ -3,8 +3,4 @@
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 #profile-web-page-url: https://redmirobot01-byte.github.io/Zippy/
 #announce: base64:4pqhIFppcHB5IFZQTiDigJQgR2l0SHViIGFya2FseSBhd3RvLXTDpHplbGVuw73DpHIgKEhhcHAgQW5kcm9pZCk=
-# Zippy VPN | Updated: 2026-12-19 00:41 UTC | Nodes: 4
-trojan://45c47cfa-67da-47e0-b20b-5efa674e6a9b@104.16.75.127:443?security=tls&type=ws&sni=unnes.ac.id.r3xxe.eu.cc&fp=chrome&path=%2Fus-gllc&host=unnes.ac.id.r3xxe.eu.cc#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%2077ms%20%C2%B7%20Zippy%20%2301
-trojan://74480619-b6a8-4ab8-94e1-1132fc18b2fa@185.18.250.252:443?security=tls&type=ws&sni=unnes.ac.id.r3xxe.eu.cc&fp=chrome&path=%2Fau-mt&host=unnes.ac.id.r3xxe.eu.cc#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%2096ms%20%C2%B7%20Zippy%20%2302
-trojan://74480619-b6a8-4ab8-94e1-1132fc18b2fa@104.16.72.70:443?security=tls&type=ws&sni=unnes.ac.id.r3xxe.eu.cc&fp=chrome&path=%2Fau-mt&host=unnes.ac.id.r3xxe.eu.cc#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%2097ms%20%C2%B7%20Zippy%20%2303
-trojan://e7TTceggMwUMg%2BaFN%3AF4@188.114.97.0:443?security=tls&type=ws&sni=apkd964o1oghltghht0l0of.pages.dev&fp=chrome&path=%2Ftr%2FK6yFgCX8e93ySqOO4K%3Fed&host=apkd964o1oghltghht0l0of.pages.dev&alpn=http%2F1.1#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20TROJAN%20%C2%B7%20121ms%20%C2%B7%20Zippy%20%2304
+# Zippy VPN | Updated: 2026-12-19 09:26 UTC | Nodes: 0
