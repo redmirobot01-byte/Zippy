@@ -3,18 +3,18 @@
   "repo": "redmirobot01-byte/Zippy",
   "branch": "main",
   "web_url": "https://redmirobot01-byte.github.io/Zippy/",
-  "updated_at": "2026-12-31T23:43:21Z",
-  "updated_human": "2026-12-31 23:43 UTC",
+  "updated_at": "2027-01-01T07:14:13Z",
+  "updated_human": "2027-01-01 07:14 UTC",
   "update_interval_hours": 3,
   "check_mode": "tcp",
   "sources_ok": 9,
   "sources_total": 13,
-  "raw_candidates": 2315,
-  "fastest_ms": 18,
-  "median_ms": 314,
+  "raw_candidates": 2408,
+  "fastest_ms": 19,
+  "median_ms": 233,
   "counts": {
-    "total": 38,
-    "happ_main": 38,
+    "total": 37,
+    "happ_main": 37,
     "happ_fast": 30,
     "reality": 0,
     "fragment": 0,
@@ -22,7 +22,7 @@
     "trojan": 0,
     "ss": 0,
     "vmess": 0,
-    "hy2": 38
+    "hy2": 37
   },
   "countries": [
     {
@@ -35,13 +35,13 @@
       "code": "FI",
       "flag": "🇫🇮",
       "name_tk": "Finlýandiýa",
-      "count": 6
+      "count": 7
     },
     {
       "code": "NL",
       "flag": "🇳🇱",
       "name_tk": "Niderlandlar",
-      "count": 5
+      "count": 6
     },
     {
       "code": "US",
@@ -53,12 +53,6 @@
       "code": "PL",
       "flag": "🇵🇱",
       "name_tk": "Polşa",
-      "count": 3
-    },
-    {
-      "code": "FR",
-      "flag": "🇫🇷",
-      "name_tk": "Fransiýa",
       "count": 2
     },
     {
@@ -86,22 +80,22 @@
       "count": 1
     },
     {
-      "code": "SG",
-      "flag": "🇸🇬",
-      "name_tk": "Singapur",
+      "code": "FR",
+      "flag": "🇫🇷",
+      "name_tk": "Fransiýa",
       "count": 1
     },
     {
-      "code": "JP",
-      "flag": "🇯🇵",
-      "name_tk": "Ýaponiýa",
+      "code": "SG",
+      "flag": "🇸🇬",
+      "name_tk": "Singapur",
       "count": 1
     }
   ],
   "featured_nodes": [
     {
       "id": 1,
-      "label": "🌐 GL · HYSTERIA2 · 18ms · Zippy #01",
+      "label": "🌐 GL · HYSTERIA2 · 19ms · Zippy #01",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -113,13 +107,13 @@
       "host_masked": "edge.•••.xyz",
       "port": 443,
       "sni": "hank.hankli1214.xyz",
-      "latency_ms": 18,
+      "latency_ms": 19,
       "check_method": "tls",
-      "uri": "hysteria2://02df03e3-3029-4c95-bffe-8f211b480672@edge.hankli1214.xyz:443?insecure=0&sni=hank.hankli1214.xyz&alpn=h3&obfs=salamander&obfs-password=MeJA9qgoYMH4UMunHowisrbd#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%2018ms%20%C2%B7%20Zippy%20%2301"
+      "uri": "hysteria2://02df03e3-3029-4c95-bffe-8f211b480672@edge.hankli1214.xyz:443?insecure=0&sni=hank.hankli1214.xyz&alpn=h3&obfs=salamander&obfs-password=MeJA9qgoYMH4UMunHowisrbd#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%2019ms%20%C2%B7%20Zippy%20%2301"
     },
     {
       "id": 2,
-      "label": "🌐 GL · HYSTERIA2 · 122ms · Zippy #02",
+      "label": "🌐 GL · HYSTERIA2 · 76ms · Zippy #02",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -131,31 +125,13 @@
       "host_masked": "clash2.•••.com",
       "port": 443,
       "sni": "clash2.deep-links.com",
-      "latency_ms": 122,
+      "latency_ms": 76,
       "check_method": "tls",
-      "uri": "hysteria2://4c858cccff331e64c711a199a6cb256a@clash2.deep-links.com:443?insecure=0&sni=clash2.deep-links.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20122ms%20%C2%B7%20Zippy%20%2302"
+      "uri": "hysteria2://4c858cccff331e64c711a199a6cb256a@clash2.deep-links.com:443?insecure=0&sni=clash2.deep-links.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%2076ms%20%C2%B7%20Zippy%20%2302"
     },
     {
       "id": 3,
-      "label": "🇺🇸 US · HYSTERIA2 · 129ms · Zippy #03",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "US",
-      "flag": "🇺🇸",
-      "country_tk": "ABŞ",
-      "host_masked": "198.104.•••.78",
-      "port": 8443,
-      "sni": "us.bubulf.xyz",
-      "latency_ms": 129,
-      "check_method": "tls",
-      "uri": "hysteria2://piFY4aTsACl4mfze@198.104.121.78:8443?insecure=0&sni=us.bubulf.xyz&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20129ms%20%C2%B7%20Zippy%20%2303"
-    },
-    {
-      "id": 4,
-      "label": "🇩🇪 DE · HYSTERIA2 · 314ms · Zippy #04",
+      "label": "🇩🇪 DE · HYSTERIA2 · 233ms · Zippy #03",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -167,121 +143,13 @@
       "host_masked": "de.•••.cloud",
       "port": 443,
       "sni": "de.northvale.cloud",
-      "latency_ms": 314,
+      "latency_ms": 233,
       "check_method": "tls",
-      "uri": "hysteria2://36cd82d2-50b1-400d-b520-2acc9a8a6b40@de.northvale.cloud:443?insecure=0&sni=de.northvale.cloud&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20314ms%20%C2%B7%20Zippy%20%2304"
+      "uri": "hysteria2://36cd82d2-50b1-400d-b520-2acc9a8a6b40@de.northvale.cloud:443?insecure=0&sni=de.northvale.cloud&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20233ms%20%C2%B7%20Zippy%20%2303"
     },
     {
-      "id": 5,
-      "label": "🇱🇻 LV · HYSTERIA2 · 334ms · Zippy #05",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "LV",
-      "flag": "🇱🇻",
-      "country_tk": "Latwiýa",
-      "host_masked": "lv1.•••.cloud",
-      "port": 443,
-      "sni": "lv.northvale.cloud",
-      "latency_ms": 334,
-      "check_method": "tls",
-      "uri": "hysteria2://36cd82d2-50b1-400d-b520-2acc9a8a6b40@lv1.northvale.cloud:443?insecure=0&sni=lv.northvale.cloud&alpn=h3#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%C2%B7%20HYSTERIA2%20%C2%B7%20334ms%20%C2%B7%20Zippy%20%2305"
-    },
-    {
-      "id": 6,
-      "label": "🌐 GL · HYSTERIA2 · 280ms · Zippy #06",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "UN",
-      "flag": "🌐",
-      "country_tk": "Halkara",
-      "host_masked": "45.139.•••.53",
-      "port": 443,
-      "sni": "us.oneokser.com",
-      "latency_ms": 280,
-      "check_method": "tls",
-      "uri": "hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?insecure=0&sni=us.oneokser.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20280ms%20%C2%B7%20Zippy%20%2306"
-    },
-    {
-      "id": 7,
-      "label": "🌐 GL · HYSTERIA2 · 280ms · Zippy #07",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "UN",
-      "flag": "🌐",
-      "country_tk": "Halkara",
-      "host_masked": "45.139.•••.56",
-      "port": 443,
-      "sni": "edge1.oneokser.com",
-      "latency_ms": 280,
-      "check_method": "tls",
-      "uri": "hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?insecure=0&sni=edge1.oneokser.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20280ms%20%C2%B7%20Zippy%20%2307"
-    },
-    {
-      "id": 8,
-      "label": "🌐 GL · HYSTERIA2 · 302ms · Zippy #08",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "UN",
-      "flag": "🌐",
-      "country_tk": "Halkara",
-      "host_masked": "31.59.•••.71",
-      "port": 443,
-      "sni": "backup.medic-ml.ru",
-      "latency_ms": 302,
-      "check_method": "tls",
-      "uri": "hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443?insecure=0&sni=backup.medic-ml.ru&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20302ms%20%C2%B7%20Zippy%20%2308"
-    },
-    {
-      "id": 9,
-      "label": "🌐 GL · HYSTERIA2 · 327ms · Zippy #09",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "UN",
-      "flag": "🌐",
-      "country_tk": "Halkara",
-      "host_masked": "tomsk.•••.com",
-      "port": 8443,
-      "sni": "tomsk.gosgenarchive.com",
-      "latency_ms": 327,
-      "check_method": "tls",
-      "uri": "hysteria2://cdfb74db-f288-4271-960d-6d31c4ef75cc@tomsk.gosgenarchive.com:8443?insecure=0&sni=tomsk.gosgenarchive.com&alpn=h3&obfs=salamander&obfs-password=x9KvL2mP4nC72H3w#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20327ms%20%C2%B7%20Zippy%20%2309"
-    },
-    {
-      "id": 10,
-      "label": "🇲🇰 MK · HYSTERIA2 · 367ms · Zippy #10",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "MK",
-      "flag": "🇲🇰",
-      "country_tk": "MK",
-      "host_masked": "31.59.•••.175",
-      "port": 443,
-      "sni": "mk-hy2.static-s3.org",
-      "latency_ms": 367,
-      "check_method": "tls",
-      "uri": "hysteria2://75d74301-ecd7-4869-8325-137e35119a83@31.59.83.175:443?insecure=0&sni=mk-hy2.static-s3.org&alpn=h3#%F0%9F%87%B2%F0%9F%87%B0%20MK%20%C2%B7%20HYSTERIA2%20%C2%B7%20367ms%20%C2%B7%20Zippy%20%2310"
-    },
-    {
-      "id": 11,
-      "label": "🇫🇮 FI · HYSTERIA2 · 539ms · Zippy #11",
+      "id": 4,
+      "label": "🇫🇮 FI · HYSTERIA2 · 263ms · Zippy #04",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -293,31 +161,139 @@
       "host_masked": "95.85.•••.241",
       "port": 443,
       "sni": "fi.sk33t.lol",
-      "latency_ms": 539,
+      "latency_ms": 263,
       "check_method": "tls",
-      "uri": "hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@95.85.251.241:443?insecure=0&sni=fi.sk33t.lol&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20539ms%20%C2%B7%20Zippy%20%2311"
+      "uri": "hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@95.85.251.241:443?insecure=0&sni=fi.sk33t.lol&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20263ms%20%C2%B7%20Zippy%20%2304"
     },
     {
-      "id": 12,
-      "label": "🇸🇪 SE · HYSTERIA2 · 606ms · Zippy #12",
+      "id": 5,
+      "label": "🇺🇸 US · HYSTERIA2 · 117ms · Zippy #05",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
       "transport": "QUIC",
       "security": "TLS",
-      "country": "SE",
-      "flag": "🇸🇪",
-      "country_tk": "Şwesiýa",
-      "host_masked": "62.182.•••.247",
-      "port": 443,
-      "sni": "se.sk33t.lol",
-      "latency_ms": 606,
+      "country": "US",
+      "flag": "🇺🇸",
+      "country_tk": "ABŞ",
+      "host_masked": "198.104.•••.78",
+      "port": 8443,
+      "sni": "us.bubulf.xyz",
+      "latency_ms": 117,
       "check_method": "tls",
-      "uri": "hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@62.182.192.247:443?insecure=0&sni=se.sk33t.lol&alpn=h3#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20HYSTERIA2%20%C2%B7%20606ms%20%C2%B7%20Zippy%20%2312"
+      "uri": "hysteria2://piFY4aTsACl4mfze@198.104.121.78:8443?insecure=0&sni=us.bubulf.xyz&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20117ms%20%C2%B7%20Zippy%20%2305"
     },
     {
-      "id": 13,
-      "label": "🇺🇸 US · HYSTERIA2 · 591ms · Zippy #13",
+      "id": 6,
+      "label": "🇱🇻 LV · HYSTERIA2 · 267ms · Zippy #06",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "LV",
+      "flag": "🇱🇻",
+      "country_tk": "Latwiýa",
+      "host_masked": "lv1.•••.cloud",
+      "port": 443,
+      "sni": "lv.northvale.cloud",
+      "latency_ms": 267,
+      "check_method": "tls",
+      "uri": "hysteria2://36cd82d2-50b1-400d-b520-2acc9a8a6b40@lv1.northvale.cloud:443?insecure=0&sni=lv.northvale.cloud&alpn=h3#%F0%9F%87%B1%F0%9F%87%BB%20LV%20%C2%B7%20HYSTERIA2%20%C2%B7%20267ms%20%C2%B7%20Zippy%20%2306"
+    },
+    {
+      "id": 7,
+      "label": "🌐 GL · HYSTERIA2 · 204ms · Zippy #07",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "UN",
+      "flag": "🌐",
+      "country_tk": "Halkara",
+      "host_masked": "45.139.•••.56",
+      "port": 443,
+      "sni": "edge1.oneokser.com",
+      "latency_ms": 204,
+      "check_method": "tls",
+      "uri": "hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?insecure=0&sni=edge1.oneokser.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20204ms%20%C2%B7%20Zippy%20%2307"
+    },
+    {
+      "id": 8,
+      "label": "🌐 GL · HYSTERIA2 · 215ms · Zippy #08",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "UN",
+      "flag": "🌐",
+      "country_tk": "Halkara",
+      "host_masked": "45.139.•••.53",
+      "port": 443,
+      "sni": "us.oneokser.com",
+      "latency_ms": 215,
+      "check_method": "tls",
+      "uri": "hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?insecure=0&sni=us.oneokser.com&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20215ms%20%C2%B7%20Zippy%20%2308"
+    },
+    {
+      "id": 9,
+      "label": "🌐 GL · HYSTERIA2 · 225ms · Zippy #09",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "UN",
+      "flag": "🌐",
+      "country_tk": "Halkara",
+      "host_masked": "31.59.•••.71",
+      "port": 443,
+      "sni": "backup.medic-ml.ru",
+      "latency_ms": 225,
+      "check_method": "tls",
+      "uri": "hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443?insecure=0&sni=backup.medic-ml.ru&alpn=h3#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20225ms%20%C2%B7%20Zippy%20%2309"
+    },
+    {
+      "id": 10,
+      "label": "🌐 GL · HYSTERIA2 · 255ms · Zippy #10",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "UN",
+      "flag": "🌐",
+      "country_tk": "Halkara",
+      "host_masked": "tomsk.•••.com",
+      "port": 8443,
+      "sni": "tomsk.gosgenarchive.com",
+      "latency_ms": 255,
+      "check_method": "tls",
+      "uri": "hysteria2://cdfb74db-f288-4271-960d-6d31c4ef75cc@tomsk.gosgenarchive.com:8443?insecure=0&sni=tomsk.gosgenarchive.com&alpn=h3&obfs=salamander&obfs-password=x9KvL2mP4nC72H3w#%F0%9F%8C%90%20GL%20%C2%B7%20HYSTERIA2%20%C2%B7%20255ms%20%C2%B7%20Zippy%20%2310"
+    },
+    {
+      "id": 11,
+      "label": "🇲🇰 MK · HYSTERIA2 · 307ms · Zippy #11",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "MK",
+      "flag": "🇲🇰",
+      "country_tk": "MK",
+      "host_masked": "31.59.•••.175",
+      "port": 443,
+      "sni": "mk-hy2.static-s3.org",
+      "latency_ms": 307,
+      "check_method": "tls",
+      "uri": "hysteria2://75d74301-ecd7-4869-8325-137e35119a83@31.59.83.175:443?insecure=0&sni=mk-hy2.static-s3.org&alpn=h3#%F0%9F%87%B2%F0%9F%87%B0%20MK%20%C2%B7%20HYSTERIA2%20%C2%B7%20307ms%20%C2%B7%20Zippy%20%2311"
+    },
+    {
+      "id": 12,
+      "label": "🇺🇸 US · HYSTERIA2 · 884ms · Zippy #12",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -329,13 +305,13 @@
       "host_masked": "216.167.•••.27",
       "port": 443,
       "sni": "yukari.leeinx.com",
-      "latency_ms": 591,
+      "latency_ms": 884,
       "check_method": "tls",
-      "uri": "hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@216.167.114.27:443?insecure=0&sni=yukari.leeinx.com&alpn=h3&obfs=salamander&obfs-password=BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20591ms%20%C2%B7%20Zippy%20%2313"
+      "uri": "hysteria2://wJWujd2BF6RNGvAVemJgUYDTcUgS5GzvOl6ynpx6tvJ1ZvqPdQmFkTsedhHyStd-@216.167.114.27:443?insecure=0&sni=yukari.leeinx.com&alpn=h3&obfs=salamander&obfs-password=BD3BPJD7nH9xwVpq5flKpxK7p2q_7s1g2RPdCUH3b6B5NAcvmR8Hl-EjReSGD3hC#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20884ms%20%C2%B7%20Zippy%20%2312"
     },
     {
-      "id": 14,
-      "label": "🇵🇱 PL · HYSTERIA2 · Zippy #14",
+      "id": 13,
+      "label": "🇵🇱 PL · HYSTERIA2 · Zippy #13",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -349,11 +325,11 @@
       "sni": "arena-pl.lalibobi.online",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?insecure=0&sni=arena-pl.lalibobi.online&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20PL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2314"
+      "uri": "hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?insecure=0&sni=arena-pl.lalibobi.online&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20PL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2313"
     },
     {
-      "id": 15,
-      "label": "🇵🇱 PL · HYSTERIA2 · Zippy #15",
+      "id": 14,
+      "label": "🇵🇱 PL · HYSTERIA2 · Zippy #14",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -367,11 +343,11 @@
       "sni": "arena-pl.lalibobi.online",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?insecure=0&sni=arena-pl.lalibobi.online&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20PL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2315"
+      "uri": "hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?insecure=0&sni=arena-pl.lalibobi.online&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20PL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2314"
     },
     {
-      "id": 16,
-      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #16",
+      "id": 15,
+      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #15",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -385,7 +361,25 @@
       "sni": "de1.sferavpn.pro",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://cd74c0a406664a5bc0bac098220a2468@2.27.59.206:443?insecure=0&sni=de1.sferavpn.pro&alpn=h3&obfs=salamander&obfs-password=44f1c1e2f8b99e792ceed574627a1eb0#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2316"
+      "uri": "hysteria2://cd74c0a406664a5bc0bac098220a2468@2.27.59.206:443?insecure=0&sni=de1.sferavpn.pro&alpn=h3&obfs=salamander&obfs-password=44f1c1e2f8b99e792ceed574627a1eb0#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2315"
+    },
+    {
+      "id": 16,
+      "label": "🇸🇪 SE · HYSTERIA2 · Zippy #16",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "SE",
+      "flag": "🇸🇪",
+      "country_tk": "Şwesiýa",
+      "host_masked": "62.182.•••.247",
+      "port": 443,
+      "sni": "se.sk33t.lol",
+      "latency_ms": null,
+      "check_method": "source",
+      "uri": "hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@62.182.192.247:443?insecure=0&sni=se.sk33t.lol&alpn=h3#%F0%9F%87%B8%F0%9F%87%AA%20SE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2316"
     },
     {
       "id": 17,
@@ -443,7 +437,25 @@
     },
     {
       "id": 20,
-      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #20",
+      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #20",
+      "protocol": "hy2",
+      "raw_protocol": "hy2",
+      "badge": "HYSTERIA2",
+      "transport": "QUIC",
+      "security": "TLS",
+      "country": "NL",
+      "flag": "🇳🇱",
+      "country_tk": "Niderlandlar",
+      "host_masked": "62.212.•••.76",
+      "port": 443,
+      "sni": "62-212-79-76.sslip.io",
+      "latency_ms": null,
+      "check_method": "source",
+      "uri": "hysteria2://d3895603-3164-4003-b85c-70f171ab30b5@62.212.79.76:443?insecure=0&sni=62-212-79-76.sslip.io&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2320"
+    },
+    {
+      "id": 21,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #21",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -457,29 +469,29 @@
       "sni": "fenko.roytg.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443?insecure=0&sni=fenko.roytg.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2320"
+      "uri": "hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443?insecure=0&sni=fenko.roytg.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2321"
     },
     {
-      "id": 21,
-      "label": "🇫🇷 FR · HYSTERIA2 · Zippy #21",
+      "id": 22,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #22",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
       "transport": "QUIC",
       "security": "TLS",
-      "country": "FR",
-      "flag": "🇫🇷",
-      "country_tk": "Fransiýa",
-      "host_masked": "89.42.•••.237",
+      "country": "FI",
+      "flag": "🇫🇮",
+      "country_tk": "Finlýandiýa",
+      "host_masked": "fi.•••.xyz",
       "port": 443,
-      "sni": "hy2.266074.xyz",
+      "sni": "fi.alderfield.apruxdomain.xyz",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://d236e960c88dc9305151f2a76bea9820@89.42.95.237:443?insecure=0&sni=hy2.266074.xyz&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2321"
+      "uri": "hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?insecure=0&sni=fi.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2322"
     },
     {
-      "id": 22,
-      "label": "🇨🇭 CH · HYSTERIA2 · Zippy #22",
+      "id": 23,
+      "label": "🇨🇭 CH · HYSTERIA2 · Zippy #23",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -493,11 +505,11 @@
       "sni": "ch.alderfield.apruxdomain.xyz",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?insecure=0&sni=ch.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%A8%F0%9F%87%AD%20CH%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2322"
+      "uri": "hysteria2://96c05d38-f509-4968-8970-4a11918983ec@132.243.167.204:443?insecure=0&sni=ch.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%A8%F0%9F%87%AD%20CH%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2323"
     },
     {
-      "id": 23,
-      "label": "🇫🇷 FR · HYSTERIA2 · Zippy #23",
+      "id": 24,
+      "label": "🇫🇷 FR · HYSTERIA2 · Zippy #24",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -511,11 +523,11 @@
       "sni": "fastlinkdownload.song69.fun",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://1953e43b-605c-4262-83eb-41a80646b801@87.76.211.161:443?insecure=0&sni=fastlinkdownload.song69.fun&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2323"
+      "uri": "hysteria2://1953e43b-605c-4262-83eb-41a80646b801@87.76.211.161:443?insecure=0&sni=fastlinkdownload.song69.fun&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2324"
     },
     {
-      "id": 24,
-      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #24",
+      "id": 25,
+      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #25",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -529,11 +541,11 @@
       "sni": "ru4-selfsni-node.nekopass.ru",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://1Bao3iudBk7TXRea@45.92.160.85:8443?insecure=0&sni=ru4-selfsni-node.nekopass.ru&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2324"
+      "uri": "hysteria2://1Bao3iudBk7TXRea@45.92.160.85:8443?insecure=0&sni=ru4-selfsni-node.nekopass.ru&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2325"
     },
     {
-      "id": 25,
-      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #25",
+      "id": 26,
+      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #26",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -547,11 +559,11 @@
       "sni": "grape-turbo-fr.roxa.org",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.131:8443?insecure=0&sni=grape-turbo-fr.roxa.org&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2325"
+      "uri": "hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.131:8443?insecure=0&sni=grape-turbo-fr.roxa.org&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2326"
     },
     {
-      "id": 26,
-      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #26",
+      "id": 27,
+      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #27",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -565,11 +577,11 @@
       "sni": "grape-turbo-fr.roxa.org",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.133:8443?insecure=0&sni=grape-turbo-fr.roxa.org&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2326"
+      "uri": "hysteria2://s0_sdK93x9wer_D02Lz9cvK3_Sa014Oakl_C2z@46.229.243.133:8443?insecure=0&sni=grape-turbo-fr.roxa.org&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2327"
     },
     {
-      "id": 27,
-      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #27",
+      "id": 28,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #28",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -583,11 +595,11 @@
       "sni": "hopp-legend-se.roxa.org",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@222.167.212.81:8443?insecure=0&sni=hopp-legend-se.roxa.org&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2327"
+      "uri": "hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@222.167.212.81:8443?insecure=0&sni=hopp-legend-se.roxa.org&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2328"
     },
     {
-      "id": 28,
-      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #28",
+      "id": 29,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #29",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -601,11 +613,11 @@
       "sni": "grape-power-pl.ddnsguru.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://Apt1923_N9x234gn_Nal5Nx3j_s@81.27.102.215:8443?insecure=0&sni=grape-power-pl.ddnsguru.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2328"
+      "uri": "hysteria2://Apt1923_N9x234gn_Nal5Nx3j_s@81.27.102.215:8443?insecure=0&sni=grape-power-pl.ddnsguru.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2329"
     },
     {
-      "id": 29,
-      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #29",
+      "id": 30,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #30",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -619,11 +631,11 @@
       "sni": "hopp-legend-se.roxa.org",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@185.79.138.71:8443?insecure=0&sni=hopp-legend-se.roxa.org&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2329"
+      "uri": "hysteria2://h_B9x3942fJ9x_Kpx3914KQ_nZ934HFg_rT@185.79.138.71:8443?insecure=0&sni=hopp-legend-se.roxa.org&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2330"
     },
     {
-      "id": 30,
-      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #30",
+      "id": 31,
+      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #31",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -637,11 +649,11 @@
       "sni": "www.amd.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://JxCHTtg2gX@91.107.152.188:40460?insecure=0&sni=www.amd.com&alpn=h3&obfs=salamander&obfs-password=t-me-V2RayyNGvpn&pinSHA256=52c567daa2ae092d33e0f2b49729505bb43760622ac7915581bc78c668ee9b8e#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2330"
+      "uri": "hysteria2://JxCHTtg2gX@91.107.152.188:40460?insecure=0&sni=www.amd.com&alpn=h3&obfs=salamander&obfs-password=t-me-V2RayyNGvpn&pinSHA256=52c567daa2ae092d33e0f2b49729505bb43760622ac7915581bc78c668ee9b8e#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2331"
     },
     {
-      "id": 31,
-      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #31",
+      "id": 32,
+      "label": "🇩🇪 DE · HYSTERIA2 · Zippy #32",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -655,11 +667,11 @@
       "sni": "ganlanc.at",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://HATATEAYA@77.90.15.183:8964?insecure=0&sni=ganlanc.at&alpn=h3&obfs=salamander&obfs-password=salamander#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2331"
+      "uri": "hysteria2://HATATEAYA@77.90.15.183:8964?insecure=0&sni=ganlanc.at&alpn=h3&obfs=salamander&obfs-password=salamander#%F0%9F%87%A9%F0%9F%87%AA%20DE%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2332"
     },
     {
-      "id": 32,
-      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #32",
+      "id": 33,
+      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #33",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -673,11 +685,11 @@
       "sni": "api.push.apple.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?insecure=0&sni=api.push.apple.com&alpn=h3&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2332"
+      "uri": "hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?insecure=0&sni=api.push.apple.com&alpn=h3&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2333"
     },
     {
-      "id": 33,
-      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #33",
+      "id": 34,
+      "label": "🇳🇱 NL · HYSTERIA2 · Zippy #34",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -691,11 +703,11 @@
       "sni": "api.push.apple.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.247.105:47751?insecure=0&sni=api.push.apple.com&alpn=h3&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2333"
+      "uri": "hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.247.105:47751?insecure=0&sni=api.push.apple.com&alpn=h3&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#%F0%9F%87%B3%F0%9F%87%B1%20NL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2334"
     },
     {
-      "id": 34,
-      "label": "🇺🇸 US · HYSTERIA2 · Zippy #34",
+      "id": 35,
+      "label": "🇺🇸 US · HYSTERIA2 · Zippy #35",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -709,11 +721,11 @@
       "sni": "us3.lumacache.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://1798449136@84.38.185.57:443?insecure=0&sni=us3.lumacache.com&alpn=h3&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2334"
+      "uri": "hysteria2://1798449136@84.38.185.57:443?insecure=0&sni=us3.lumacache.com&alpn=h3&obfs=salamander&obfs-password=fbc3a41c559ee748addc954c9528734684c2235f486fed5d#%F0%9F%87%BA%F0%9F%87%B8%20US%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2335"
     },
     {
-      "id": 35,
-      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #35",
+      "id": 36,
+      "label": "🇫🇮 FI · HYSTERIA2 · Zippy #36",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -727,11 +739,11 @@
       "sni": "se-carrier.lumacache.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://1798749581%3Aae0a242b-6427-4dca-917c-0a383ba9448b%3A6hrpk1NutuFzLwHktBGFR8pNmsDudbqplAQPcJY9doI@84.38.185.57:36125?insecure=0&sni=se-carrier.lumacache.com&alpn=h3&obfs=salamander&obfs-password=0835db0a7f79088b9cec71104e40669f7382deb64b0ea12e#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2335"
+      "uri": "hysteria2://1798749581%3Aae0a242b-6427-4dca-917c-0a383ba9448b%3A6hrpk1NutuFzLwHktBGFR8pNmsDudbqplAQPcJY9doI@84.38.185.57:36125?insecure=0&sni=se-carrier.lumacache.com&alpn=h3&obfs=salamander&obfs-password=0835db0a7f79088b9cec71104e40669f7382deb64b0ea12e#%F0%9F%87%AB%F0%9F%87%AE%20FI%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2336"
     },
     {
-      "id": 36,
-      "label": "🇸🇬 SG · HYSTERIA2 · Zippy #36",
+      "id": 37,
+      "label": "🇸🇬 SG · HYSTERIA2 · Zippy #37",
       "protocol": "hy2",
       "raw_protocol": "hy2",
       "badge": "HYSTERIA2",
@@ -745,43 +757,7 @@
       "sni": "www.bing.com",
       "latency_ms": null,
       "check_method": "source",
-      "uri": "hysteria2://d042d150716709bb778cc73889cddb02@138.2.89.249:443?insecure=0&sni=www.bing.com&alpn=h3&obfs=salamander&obfs-password=309502c4a8df10b46fb976d4a8c43f42#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2336"
-    },
-    {
-      "id": 37,
-      "label": "🇯🇵 JP · HYSTERIA2 · Zippy #37",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "JP",
-      "flag": "🇯🇵",
-      "country_tk": "Ýaponiýa",
-      "host_masked": "141.11.•••.75",
-      "port": 443,
-      "sni": "jp2-hy2.yuzakitsukasa.top",
-      "latency_ms": null,
-      "check_method": "source",
-      "uri": "hysteria2://ev98SLmY6ryn9ojNIcwt@141.11.138.75:443?insecure=0&sni=jp2-hy2.yuzakitsukasa.top&alpn=h3&obfs=salamander&obfs-password=pqB5vngXlBmrlwih#%F0%9F%87%AF%F0%9F%87%B5%20JP%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2337"
-    },
-    {
-      "id": 38,
-      "label": "🇵🇱 PL · HYSTERIA2 · Zippy #38",
-      "protocol": "hy2",
-      "raw_protocol": "hy2",
-      "badge": "HYSTERIA2",
-      "transport": "QUIC",
-      "security": "TLS",
-      "country": "PL",
-      "flag": "🇵🇱",
-      "country_tk": "Polşa",
-      "host_masked": "185.137.•••.132",
-      "port": 36123,
-      "sni": "pl2.lumacache.com",
-      "latency_ms": null,
-      "check_method": "source",
-      "uri": "hysteria2://1798749581%3Aae0a242b-6427-4dca-917c-0a383ba9448b%3AZbjxAeYCk-TUkwC0h1LyuJNZCwXz7aa2RdwplJQReGU@185.137.233.132:36123?insecure=0&sni=pl2.lumacache.com&alpn=h3&obfs=salamander&obfs-password=70677630c871526f56397d06a828595217391136347ac7c6#%F0%9F%87%B5%F0%9F%87%B1%20PL%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2338"
+      "uri": "hysteria2://d042d150716709bb778cc73889cddb02@138.2.89.249:443?insecure=0&sni=www.bing.com&alpn=h3&obfs=salamander&obfs-password=309502c4a8df10b46fb976d4a8c43f42#%F0%9F%87%B8%F0%9F%87%AC%20SG%20%C2%B7%20HYSTERIA2%20%C2%B7%20Zippy%20%2337"
     }
   ]
 }
